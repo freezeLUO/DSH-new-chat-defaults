@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "New chat defaults",
+    "description": "Choose the permission mode and Agent Teams collaboration state for new blank root conversations, including the experimental Auto review mode. Set it in Settings → New chat defaults. Existing conversations, forks, side chats, rewinds, resumed sessions, and subagents keep their settings. Auto review adds a model request for each reviewed tool call and consumes extra tokens; when its integration is unavailable, it is shown as unavailable. Agent Teams also needs its task tools to be composed."
+  }
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none" role="img" aria-label="New chat defaults">
+  <path d="M9 6.5h18a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H18.5l-5.5 4v-4H9a5 5 0 0 1-5-5v-10a5 5 0 0 1 5-5Z" stroke="#7f97ac" stroke-width="2.1" stroke-linejoin="round"/>
+  <path d="M11 13.3h14" stroke="#7f97ac" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="22.2" cy="13.3" r="2.5" fill="#4f8df7"/>
+  <path d="M11 21.1h14" stroke="#7f97ac" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="14.8" cy="21.1" r="2.5" fill="#36a86b"/>
+</svg>

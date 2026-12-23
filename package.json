@@ -1,0 +1,51 @@
+{
+  "name": "@local/dsh-new-chat-defaults",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Set default permission mode and Agent Teams collaboration for new DeepSeek Harness conversations.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/freezeLUO/DSH-new-chat-defaults.git"
+  },
+  "homepage": "https://github.com/freezeLUO/DSH-new-chat-defaults#readme",
+  "bugs": {
+    "url": "https://github.com/freezeLUO/DSH-new-chat-defaults/issues"
+  },
+  "scripts": {
+    "test": "node --test test/index.test.mjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "docs"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-settings-general"
+      ]
+    }
+  }
+}

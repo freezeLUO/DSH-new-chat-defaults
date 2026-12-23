@@ -1,0 +1,3 @@
+- insert:
+    - id: new-chat-defaults
+      name: '@local/dsh-new-chat-defaults'
